@@ -10,8 +10,6 @@ The library is headless. You choose semantics, row components, layout, colors an
 pnpm add @usevibejs/virtual @usevibejs/ui
 ```
 
-This is the intended release installation command. The current repository is locally prepared and unpublished. To test it before publication, run `pnpm build` then `pnpm pack`, and install the generated tarball in your application. No sibling repository is required by the packed library.
-
 Use matching Vibe.js runtime and compiler versions. The tested runtime/compiler version is 0.1.0. Node tooling targets Node ^24.15.0 or >=26, ESM and strict TypeScript.
 
 ## Quick start
