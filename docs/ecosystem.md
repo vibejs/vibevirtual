@@ -16,7 +16,7 @@ The deterministic fixture is a bounded 500-result source with a 50-row page. It 
 
 ## VibeDND
 
-The provided VibeDND directory was empty during investigation. No drag, overlay, autoscroll, offscreen collision, cross-container or keyboard-sorting API could be verified. There is no supported Kanban demo. A future integration must retain the dragged ID, use the engine's supported overlay and virtual collision mechanisms, and verify offscreen autoscroll/reordering before claiming support.
+VibeDND is not integrated: no drag, overlay, autoscroll, offscreen collision, cross-container or keyboard-sorting API was tested with a virtual list. There is no supported Kanban demo. A future integration must retain the dragged ID, use the engine's supported overlay and virtual collision mechanisms, and verify offscreen autoscroll/reordering before claiming support.
 
 ## VibeUse
 
@@ -34,4 +34,4 @@ ScrollArea's inner scroll-area-viewport is the actual scroller; a ref to its wra
 
 ## Reproducible fixtures
 
-These ecosystem packages were available locally but not published to npm. Private workspace snapshots record source commits and licenses in integrations/vendor. They are excluded from the npm tarball. Replace them with published dependencies when the ecosystem releases them; there are no external filesystem dependencies in the library package.
+The workbench runs against private workspace snapshots of these packages, which record source commits and licenses in integrations/vendor. They are excluded from the npm tarball; there are no external filesystem dependencies in the library package. Install the released packages from npm in an application.

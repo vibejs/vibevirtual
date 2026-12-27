@@ -1,7 +1,7 @@
 {
   "name": "@usevibejs/virtual",
   "version": "0.1.0",
-  "description": "Render Millions. Mount Only What Matters. Headless virtualization for Vibe.js, powered by TanStack Virtual Core.",
+  "description": "Render Millions. Mount Only What Matters. Headless virtualization for Vibe.js, powered by TanStack Virtual Core. Experimental.",
   "keywords": [
     "headless",
     "tanstack",
