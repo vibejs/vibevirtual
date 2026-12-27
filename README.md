@@ -10,7 +10,7 @@ Native, headless virtualization for Vibe.js, powered by **TanStack Virtual Core 
 pnpm add @usevibejs/virtual @usevibejs/ui
 ```
 
-Vibe.js runtime and compiler must have matching versions. VibeVirtual's peer is `@usevibejs/ui ^0.1.0`.
+Vibe.js runtime and compiler must have matching versions. VibeVirtual's peer is `@usevibejs/ui ^0.2.0`.
 
 ```vibe
 <script setup lang="ts">

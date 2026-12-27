@@ -22,12 +22,12 @@ try {
         name: 'independent-virtual-consumer',
         private: true,
         type: 'module',
-        dependencies: { '@usevibejs/virtual': `file:${tarball}`, '@usevibejs/ui': '0.1.0' },
+        dependencies: { '@usevibejs/virtual': `file:${tarball}`, '@usevibejs/ui': '0.2.0' },
         devDependencies: {
-          '@usevibejs/compiler': '0.1.0',
-          '@usevibejs/language-tools': '0.1.0',
+          '@usevibejs/compiler': '0.2.0',
+          '@usevibejs/language-tools': '0.2.0',
           typescript: '7.1.0-dev.20261015.1',
-          vite: '8.3.4',
+          vite: '8.3.8',
         },
       },
       null,
@@ -43,7 +43,7 @@ try {
     exports: Record<string, unknown>;
   };
   assert.deepEqual(manifest.dependencies, { '@tanstack/virtual-core': '3.19.8' });
-  assert.deepEqual(manifest.peerDependencies, { '@usevibejs/ui': '^0.1.0' });
+  assert.deepEqual(manifest.peerDependencies, { '@usevibejs/ui': '^0.2.0' });
   assert.deepEqual(Object.keys(manifest.exports), ['.', './package.json']);
   const loaded = (await import(
     pathToFileURL(join(consumer, 'node_modules/@usevibejs/virtual/dist/index.js')).href

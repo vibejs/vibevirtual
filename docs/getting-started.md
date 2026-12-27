@@ -10,7 +10,7 @@ The library is headless. You choose semantics, row components, layout, colors an
 pnpm add @usevibejs/virtual @usevibejs/ui
 ```
 
-Use matching Vibe.js runtime and compiler versions. The tested runtime/compiler version is 0.1.0. Node tooling targets Node ^24.15.0 or >=26, ESM and strict TypeScript.
+Use matching Vibe.js runtime and compiler versions. The tested runtime/compiler version is 0.2.0. Node tooling targets Node ^24.15.0 or >=26, ESM and strict TypeScript.
 
 ## Quick start
 

@@ -7,9 +7,9 @@ catalog:
   '@tanstack/virtual-core': 3.19.8
   '@changesets/cli': 3.0.3
   '@types/node': 24.19.2
-  '@usevibejs/ui': 0.1.0
-  '@usevibejs/compiler': 0.1.0
-  '@usevibejs/language-tools': 0.1.0
+  '@usevibejs/ui': 0.2.0
+  '@usevibejs/compiler': 0.2.0
+  '@usevibejs/language-tools': 0.2.0
   '@usevibejs/table': 0.1.0
   '@usevibejs/query': 0.1.0
   '@usevibejs/motion': 0.1.0
@@ -29,7 +29,7 @@ catalog:
   oxlint: 1.88.0
   tsdown: 0.23.1
   typescript: 7.0.2
-  vite: 8.3.4
+  vite: 8.3.8
   vitest: 5.0.5
 catalogs:
   ts-next:

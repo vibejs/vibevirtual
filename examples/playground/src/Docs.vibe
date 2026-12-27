@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, ref } from '@usevibejs/ui';
+import { computed, ref, trustHtml } from '@usevibejs/ui';
 import { pages } from './docs.generated.ts';
 import Input from './components/ui/Input.vibe';
 const query = ref(''); const active = ref('getting-started'); const copied = ref('');
@@ -13,5 +13,5 @@ async function copy(event: MouseEvent) {
 }
 </script>
 <template>
-  <div class="docs-layout"><nav class="docs-nav" aria-label="Documentation"><span class="eyebrow">DOCUMENTATION</span><Input v-model="query" aria-label="Search documentation" placeholder="Find a topic…" /><button v-for="page in visible" :key="page.id" :class="{ active: active === page.id }" @click="active = page.id">{{ page.title }}</button><p v-if="!visible.length" class="muted">No topics match this search.</p><a href="?demo=explorer">Try the live examples ↗</a></nav><article class="docs-article" @click="copy"><div v-html="current.html"></div><p class="sr-only" role="status">{{ copied }}</p></article></div>
+  <div class="docs-layout"><nav class="docs-nav" aria-label="Documentation"><span class="eyebrow">DOCUMENTATION</span><Input v-model="query" aria-label="Search documentation" placeholder="Find a topic…" /><button v-for="page in visible" :key="page.id" :class="{ active: active === page.id }" @click="active = page.id">{{ page.title }}</button><p v-if="!visible.length" class="muted">No topics match this search.</p><a href="?demo=explorer">Try the live examples ↗</a></nav><article class="docs-article" @click="copy"><div v-html="trustHtml(current.html)"></div><p class="sr-only" role="status">{{ copied }}</p></article></div>
 </template>
