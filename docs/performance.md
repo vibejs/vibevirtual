@@ -12,7 +12,7 @@ Run `pnpm bench` against the production build. The benchmark records hardware/OS
 
 Mount timing includes the workbench, font and script startup and first virtual range. It is not a microbenchmark of one function. Heap metrics include the browser page and ecosystem code, are collected without forcing GC, and should not be treated as retained-size proofs. Observer counters count live observed targets, not browser internal allocations. Frame intervals include test automation and scheduler load.
 
-See the [measured report](../../benchmarks/results/report.md) for actual results. Timing tests have no brittle performance pass threshold. Correctness tests require bounded rows, correct identity, cleanup and reachable supported ranges.
+See the [measured report](../benchmarks/results/report.md) for actual results. Timing tests have no brittle performance pass threshold. Correctness tests require bounded rows, correct identity, cleanup and reachable supported ranges.
 
 ## Tuning
 

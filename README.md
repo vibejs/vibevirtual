@@ -1,6 +1,6 @@
 # VibeVirtual
 
-**Render Millions. Mount Only What Matters.**
+**Headless virtualization for vibe.js, powered by TanStack Virtual.**
 
 > **Experimental.** For now this library only gets security fixes, fixes for data loss, and support for new vibe.js versions.
 
