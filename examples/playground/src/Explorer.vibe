@@ -14,7 +14,7 @@ const overscan = ref(6);
 const selected = ref(-1);
 const focused = ref<number | null>(null);
 const unrelated = ref(0);
-const targetIndex = ref(Math.floor(initialCount * 0.9));
+const targetIndex = ref<number | undefined>(Math.floor(initialCount * 0.9));
 const epoch = ref(0);
 const itemCount = computed(() => ids.value?.length ?? count.value);
 const rowHeight = initialCount >= 1_000_000 ? 16 : 44;
@@ -43,7 +43,7 @@ function removeAbove() { ids.value = materialize().slice(5); }
 function reverse() { ids.value = materialize().toReversed(); }
 function filter() { focused.value = null; ids.value = materialize().filter((id) => id % 2 === 0); v.virtualizer.scrollToOffset(0); }
 function replace() { focused.value = null; epoch.value++; ids.value = null; v.virtualizer.scrollToOffset(0); }
-function jump() { v.virtualizer.scrollToIndex(Number(targetIndex.value), { align: 'start' }); }
+function jump() { if (targetIndex.value !== undefined) v.virtualizer.scrollToIndex(targetIndex.value, { align: 'start' }); }
 async function navigate(event: KeyboardEvent) {
   if (event.target !== scroll.value) return;
   const delta = event.key === 'ArrowDown' ? 1 : event.key === 'ArrowUp' ? -1 : event.key === 'PageDown' ? 10 : event.key === 'PageUp' ? -10 : 0;
